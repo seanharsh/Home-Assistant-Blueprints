@@ -227,6 +227,11 @@ action:
 
           - delay:
               seconds: 2
+
+          # Slow bulbs can report 'on' late, which would otherwise skip the loop
+          - wait_template: "{{ monitor_entity == 'none' or is_state(monitor_entity, 'on') }}"
+            timeout: 15
+            continue_on_timeout: true
     default: []
 
   - repeat:

@@ -12,6 +12,9 @@ All notable changes to this project's blueprints.
 - Already-on awareness - if the light is already on when triggered, skips the forced startup brightness/color snap and ramps from its current brightness instead
 - Auto-off timeout (`auto_off_minutes`) - optionally turn the light(s) off automatically a set number of minutes after the sunrise and any post-sunrise actions complete
 
+**Fixed:**
+- Sunrise no longer aborts right after starting when the first light is slow to report `on`; it now waits up to 15 more seconds ([#4](https://github.com/seanharsh/Home-Assistant-Blueprints/issues/4))
+
 ---
 
 ### [v1.6.0] - 2026-08-27
