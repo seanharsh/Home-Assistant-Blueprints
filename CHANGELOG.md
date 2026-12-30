@@ -4,7 +4,7 @@ All notable changes to this project's blueprints.
 
 ## Sunrise Light Simulator
 
-### [v1.7.0] - Unreleased
+### [v1.7.0] - 2026-12-30
 
 **Added:**
 - Optional presence check (`presence_entities`, `presence_state`) - gate the sunrise on one or more entities (e.g. a person) being in a required state
